@@ -1,0 +1,94 @@
+@media (max-width: 500px) {
+  input, select {
+    width: 95%;
+  }
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;          /* full viewport height */
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(120deg, #e3f2fd, #f9fbe7);
+  box-sizing: border-box;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.card {
+  position: absolute;       /* Allows positioning relative to the viewport */
+  top: 7%;                 /* Adjust this to move lower/higher from the top */
+  left: 50%;                /* Start from the horizontal center */
+  transform: translateX(-50%); /* Pull back by 50% of its width to truly center */
+  
+  /* Optional styling */
+  width: 90%;
+  max-width: 1000px;
+  padding: 25px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  border-radius: 14px;
+}
+
+.link {
+  color: #3498db;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.primary {
+  background: #3498db;
+  color: white;
+}
+
+.secondary {
+  background: #95a5a6;
+  color: white;
+}
+
+.danger {
+  background: #e74c3c;
+  color: white;
+}
+
+.style{
+  display:flex;
+  justify-content:space-between;
+  align-items:center
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.icon {
+  cursor: pointer;
+  font-size: 16px;
+  color: #e74c3c;
+}
